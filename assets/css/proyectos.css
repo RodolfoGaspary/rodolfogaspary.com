@@ -67,7 +67,7 @@ a { color: inherit; }
 .masthead-nav a:hover { color: var(--ink); }
 .masthead-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--brass); }
 
-.lang-switch {
+.masthead-nav .lang-switch {
   color: var(--brass-deep);
   font-weight: 500;
 }

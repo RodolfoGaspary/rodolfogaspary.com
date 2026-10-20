@@ -55,6 +55,12 @@ Pushing to the default branch redeploys.
 
 ## Notes
 
+- `_headers` caches `/assets/*` as `immutable` for a year, so browsers never re-check
+  those files. **Any change to the CSS or JS must bump the `?v=` query** on every page
+  that links it (e.g. `proyectos.css?v=20261020` → today's date), or returning visitors
+  keep the old file. Replaced images need a new filename for the same reason.
+- `404.html` uses root-absolute paths (`/assets/...`) because Cloudflare serves it at
+  whatever depth the missing URL had.
 - Filter categories differ per language (`todos` vs `all`) — the two JS files are not
   interchangeable.
 - `_headers` marks `/certificados/*` `noindex` so certificates stay out of search results.
