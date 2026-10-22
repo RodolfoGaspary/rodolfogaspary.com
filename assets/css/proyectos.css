@@ -387,13 +387,14 @@ a { color: inherit; }
   max-width: none;
 }
 
+/* screenshots sit on a tone field instead of inside a 1px outline */
 .shot img {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--line-strong);
-  border-radius: 4px;
 }
+.shot:not(.shot--video) { background: var(--paper-alt); padding: clamp(0.75rem, 2vw, 1.25rem); }
+.shot:not(.shot--video) figcaption { margin-top: 0.85rem; }
 
 .shot figcaption {
   margin-top: 0.75rem;
@@ -551,40 +552,106 @@ a { color: inherit; }
   padding: clamp(2.5rem, 7vh, 4.5rem) var(--gutter);
 }
 
-.study-back {
-  font-family: "Libre Franklin", system-ui, sans-serif;
-  font-size: 0.875rem; color: var(--ink-soft); text-decoration: none;
+/* first screen: name, what it is, the real action, then the lead picture */
+.study-head {
+  display: grid;
+  gap: 1.5rem 3rem;
+  align-items: end;
 }
-.study-back:hover { color: var(--ink); }
+@media (min-width: 60rem) { .study-head { grid-template-columns: 7fr 5fr; } }
 
-.study h1 {
-  margin-top: 1.5rem;
-  font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+.study-head h1 {
+  font-size: clamp(2.75rem, 6vw, 4.875rem);
   font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
 }
 
-.study-standfirst {
-  margin-top: 1.25rem;
-  max-width: 52ch;
-  font-size: clamp(1.0625rem, 1.7vw, 1.25rem);
+.study-lede { font-size: 1.125rem; color: var(--ink-mid); max-width: 42ch; }
+.study-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+
+.study-lead { margin: clamp(2rem, 5vh, 3rem) 0 0; }
+.study-lead img, .study-lead video { display: block; }
+.study-lead figcaption {
+  margin-top: 0.75rem;
+  max-width: 62ch;
+  font-family: "Libre Franklin", system-ui, sans-serif;
+  font-size: 0.9375rem;
   color: var(--ink-mid);
 }
 
+/* full-page screenshots: show the top of the page at 16:10 */
+.study-lead--shot .study-lead-plate { aspect-ratio: 16 / 10; overflow: hidden; background: var(--paper-alt); }
+.study-lead--shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+.study-lead--shot-natural img { width: 100%; height: auto; }
+
+/* charts are exported on white; multiply sets them on the field without a white box */
+.study-lead--chart { background: var(--paper-alt); padding: clamp(1rem, 3vw, 2rem); }
+.study-lead--chart img { width: 100%; height: auto; mix-blend-mode: multiply; }
+
+.study-lead--drawing .study-lead-plate {
+  aspect-ratio: 21 / 9;
+  background: var(--paper-alt);
+  display: grid;
+  place-items: center;
+}
+.study-lead--drawing svg { width: min(30rem, 62%); color: var(--ink-mid); }
+
+.study-lead--video { background: var(--ink); padding: clamp(1.25rem, 4vw, 2.5rem); }
+.study-lead--video video { width: auto; max-width: 100%; max-height: 72vh; margin-inline: auto; border-radius: 18px; }
+.study-lead--video figcaption { color: var(--paper-alt); margin-inline: auto; text-align: center; }
+
 .study-facts {
-  margin: clamp(2.5rem, 6vh, 3.5rem) 0 0;
-  padding: 1.5rem 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  margin: clamp(2rem, 5vh, 3rem) 0 0;
+  padding: 1.5rem clamp(1.25rem, 3vw, 2rem);
+  background: var(--paper-alt);
   display: grid;
   gap: 1.25rem 2.5rem;
   grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
   font-family: "Libre Franklin", system-ui, sans-serif;
 }
 
+.study-standfirst {
+  margin-top: clamp(2.5rem, 6vh, 3.5rem);
+  max-width: 52ch;
+  font-size: clamp(1.125rem, 1.8vw, 1.3125rem);
+  color: var(--ink);
+}
+
+.study-back-row { margin-top: clamp(3rem, 8vh, 5rem); }
+.study-back {
+  font-family: "Libre Franklin", system-ui, sans-serif;
+  font-size: 1rem; font-weight: 600; color: var(--brass-deep); text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) { .study-back:hover { color: var(--ink); } }
+
 .study-facts dt { font-size: 0.8125rem; color: var(--ink-soft); margin-bottom: 0.2rem; }
 .study-facts dd { margin: 0; font-size: 0.9375rem; font-weight: 500; }
 
-.study-body { margin-top: clamp(2.5rem, 6vh, 4rem); max-width: 62ch; }
+/* text keeps a readable measure; figures use the full width of the page */
+.study-body { margin-top: clamp(2.5rem, 6vh, 4rem); }
+.study-body > :not(.shot) { max-width: 62ch; }
+
+/* wide screens: headings in a left rail level with their text, so the page holds both halves.
+   Auto-placement (not dense) puts each h2 on a new row and the next block beside it. */
+@media (min-width: 60rem) {
+  .study-body {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    column-gap: 3rem;
+    align-items: start;
+  }
+  .study-body > * { grid-column: 2; }
+  .study-body > h2 { grid-column: 1; justify-self: start; }
+  .study-body > .shot { grid-column: 1 / -1; }
+  .study .study-body > h2 + * { margin-top: 3rem; }
+  .study .study-body > h2:first-child + * { margin-top: 0; }
+
+  .study-standfirst { margin-left: calc((100% - 3rem) * 4 / 12 + 3rem); }
+}
+.study-body .shot:not(.shot--video) img { width: auto; max-width: 100%; max-height: 80vh; margin-inline: auto; }
+.study-body .shot { margin-block: 2.5rem; }
 
 .study-body h2 {
   margin-top: 3rem;
@@ -626,11 +693,12 @@ a { color: inherit; }
   .work-link:active .plate { transform: scale(0.99); transition: transform 120ms var(--ease-out); }
 
   /* first screen: headline, then the side copy, then the evidence */
-  .hero h1, .hero-side, .evidence {
+  .hero h1, .hero-side, .evidence,
+  .study-head h1, .study-head-side, .study-lead {
     animation: rise 600ms var(--ease-out) both;
   }
-  .hero-side { animation-delay: 80ms; }
-  .evidence  { animation-delay: 160ms; }
+  .hero-side, .study-head-side { animation-delay: 80ms; }
+  .evidence, .study-lead       { animation-delay: 160ms; }
 
   /* motion.js adds .reveal, then .is-in once the element scrolls into view; without JS nothing is hidden */
   .reveal {
@@ -640,6 +708,10 @@ a { color: inherit; }
     transition-delay: var(--reveal-delay, 0ms);
   }
   .reveal.is-in { opacity: 1; transform: none; }
+}
+
+@media print {
+  .reveal { opacity: 1; transform: none; }
 }
 
 @keyframes rise {

@@ -44,15 +44,21 @@
 
 <main class="study">
 
-  <a class="study-back" href="../index.html#work">Back to the index</a>
+  <header class="study-head">
+    <h1>NBA career longevity</h1>
+    <div class="study-head-side">
+      <p class="study-lede">Naive Bayes classifier that predicts whether an NBA rookie will still be in the league five years later. Right 84% of the time it predicts a long career.</p>
+      <p class="study-actions">
+        <a class="button" href="../../descargas/nba-naive-bayes/nba-naive-bayes-notebook.html">View the notebook</a>
+        <a class="button button--quiet" href="../../descargas/nba-naive-bayes/nba-naive-bayes.ipynb">Notebook · .ipynb</a>
+      </p>
+    </div>
+  </header>
 
-  <h1>NBA career longevity</h1>
-
-  <p class="study-standfirst">
-    Will an NBA rookie still be in the league five years from now? A Gaussian Naive Bayes
-    classifier trained on first-season statistics. It is right 84% of the time it predicts
-    a long career, but it misses almost half of them.
-  </p>
+  <figure class="study-lead study-lead--chart">
+    <img src="../../assets/img/nba-resultados-en.jpg" alt="Confusion matrix with 105 true negatives, 22 false positives, 94 false negatives and 114 true positives, next to the four metrics compared with the 0.621 baseline" loading="lazy" width="1464" height="593">
+    <figcaption>The 94 false negatives are the weak spot: players who did last five years and the model ruled out.</figcaption>
+  </figure>
 
   <dl class="study-facts">
     <div><dt>Role</dt><dd>Modelling and evaluation, individual work</dd></div>
@@ -60,6 +66,12 @@
     <div><dt>Data</dt><dd>1,340 players · rookie-season statistics</dd></div>
     <div><dt>Tools</dt><dd>Python, pandas, scikit-learn</dd></div>
   </dl>
+
+  <p class="study-standfirst">
+    Will an NBA rookie still be in the league five years from now? A Gaussian Naive Bayes
+    classifier trained on first-season statistics. It is right 84% of the time it predicts
+    a long career, but it misses almost half of them.
+  </p>
 
   <div class="study-body">
 
@@ -88,11 +100,6 @@
       <div><dt>Accuracy</dt><dd>0.654</dd></div>
       <div><dt>F1</dt><dd>0.663</dd></div>
     </dl>
-
-    <figure class="shot">
-      <img src="../../assets/img/nba-resultados-en.jpg" alt="Confusion matrix with 105 true negatives, 22 false positives, 94 false negatives and 114 true positives, next to the four metrics compared with the 0.621 baseline" loading="lazy" width="1464" height="593">
-      <figcaption>The 94 false negatives are the weak spot: players who did last five years and the model ruled out.</figcaption>
-    </figure>
 
     <h2>What the numbers say</h2>
     <p>
@@ -130,6 +137,9 @@
 
   </div>
 
+
+  <p class="study-back-row"><a class="study-back" href="../index.html#work">← All projects</a></p>
+
 </main>
 
 <footer class="colophon">
@@ -138,5 +148,6 @@
   <p class="colophon-links"><a href="https://www.linkedin.com/in/rodolfo-gaspary">LinkedIn</a> · <a href="https://github.com/RodolfoGaspary">GitHub</a></p>
 </footer>
 
+<script src="../../assets/js/motion.js?v=20261021"></script>
 </body>
 </html>

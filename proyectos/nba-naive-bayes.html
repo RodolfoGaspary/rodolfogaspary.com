@@ -44,15 +44,21 @@
 
 <main class="study">
 
-  <a class="study-back" href="../index.html#trabajo">Volver al índice</a>
+  <header class="study-head">
+    <h1>Permanencia en la NBA</h1>
+    <div class="study-head-side">
+      <p class="study-lede">Clasificador Naive Bayes que predice si un novato de la NBA seguirá en la liga cinco años después. Acierta el 84&nbsp;% de sus predicciones positivas.</p>
+      <p class="study-actions">
+        <a class="button" href="../descargas/nba-naive-bayes/nba-naive-bayes-notebook.html">Ver el notebook</a>
+        <a class="button button--quiet" href="../descargas/nba-naive-bayes/nba-naive-bayes.ipynb">Notebook · .ipynb</a>
+      </p>
+    </div>
+  </header>
 
-  <h1>Permanencia de jugadores en la NBA</h1>
-
-  <p class="study-standfirst">
-    ¿Seguirá un novato en la NBA cinco años después? Un clasificador Naive Bayes gaussiano
-    entrenado con las estadísticas de su primera temporada. Acierta el 84&nbsp;% de las veces
-    que predice una carrera larga, pero deja pasar casi la mitad de ellas.
-  </p>
+  <figure class="study-lead study-lead--chart">
+    <img src="../assets/img/nba-resultados-es.jpg" alt="Matriz de confusión con 105 verdaderos negativos, 22 falsos positivos, 94 falsos negativos y 114 verdaderos positivos, junto a las cuatro métricas comparadas con la línea base de 0.621" loading="lazy" width="1458" height="595">
+    <figcaption>Los 94 falsos negativos son el punto débil: jugadores que sí duraron cinco años y el modelo descartó.</figcaption>
+  </figure>
 
   <dl class="study-facts">
     <div><dt>Rol</dt><dd>Modelado y evaluación, trabajo individual</dd></div>
@@ -60,6 +66,12 @@
     <div><dt>Datos</dt><dd>1,340 jugadores · estadísticas de temporada de novato</dd></div>
     <div><dt>Herramientas</dt><dd>Python, pandas, scikit-learn</dd></div>
   </dl>
+
+  <p class="study-standfirst">
+    ¿Seguirá un novato en la NBA cinco años después? Un clasificador Naive Bayes gaussiano
+    entrenado con las estadísticas de su primera temporada. Acierta el 84&nbsp;% de las veces
+    que predice una carrera larga, pero deja pasar casi la mitad de ellas.
+  </p>
 
   <div class="study-body">
 
@@ -89,11 +101,6 @@
       <div><dt>Exactitud</dt><dd>0.654</dd></div>
       <div><dt>F1</dt><dd>0.663</dd></div>
     </dl>
-
-    <figure class="shot">
-      <img src="../assets/img/nba-resultados-es.jpg" alt="Matriz de confusión con 105 verdaderos negativos, 22 falsos positivos, 94 falsos negativos y 114 verdaderos positivos, junto a las cuatro métricas comparadas con la línea base de 0.621" loading="lazy" width="1458" height="595">
-      <figcaption>Los 94 falsos negativos son el punto débil: jugadores que sí duraron cinco años y el modelo descartó.</figcaption>
-    </figure>
 
     <h2>Lo que dicen los números</h2>
     <p>
@@ -132,6 +139,9 @@
 
   </div>
 
+
+  <p class="study-back-row"><a class="study-back" href="../index.html#trabajo">← Todos los proyectos</a></p>
+
 </main>
 
 <footer class="colophon">
@@ -140,5 +150,6 @@
   <p class="colophon-links"><a href="https://www.linkedin.com/in/rodolfo-gaspary">LinkedIn</a> · <a href="https://github.com/RodolfoGaspary">GitHub</a></p>
 </footer>
 
+<script src="../assets/js/motion.js?v=20261021"></script>
 </body>
 </html>

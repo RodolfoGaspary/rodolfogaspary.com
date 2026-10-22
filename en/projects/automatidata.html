@@ -44,15 +44,21 @@
 
 <main class="study">
 
-  <a class="study-back" href="../index.html#work">Back to the index</a>
+  <header class="study-head">
+    <h1>Taxi fare model</h1>
+    <div class="study-head-side">
+      <p class="study-lede">Multiple linear regression that estimates a New York taxi fare before the trip. Test R² of 0.87 and a mean error of $2.16.</p>
+      <p class="study-actions">
+        <a class="button" href="../../descargas/automatidata/automatidata-notebook.html">View the notebook</a>
+        <a class="button button--quiet" href="https://github.com/RodolfoGaspary/NYC-Taxi-Fare-Regression">GitHub repository</a>
+      </p>
+    </div>
+  </header>
 
-  <h1>Taxi fare model</h1>
-
-  <p class="study-standfirst">
-    Estimating what a New York taxi will cost before you get in, knowing only where it
-    starts, where it ends and what time it is. A multiple linear regression model that
-    explains 87% of the variation in fares with a mean error of $2.16.
-  </p>
+  <figure class="study-lead study-lead--chart">
+    <img src="../../assets/img/automatidata-resultados.jpg" alt="Actual versus predicted fare, and a residual distribution centred on zero" loading="lazy" width="1654" height="588">
+    <figcaption>Left: actual versus predicted fare. Right: residuals cluster around zero (mean 0.02).</figcaption>
+  </figure>
 
   <dl class="study-facts">
     <div><dt>Role</dt><dd>Analysis and modelling, individual work</dd></div>
@@ -60,6 +66,12 @@
     <div><dt>Data</dt><dd>22,699 trips · NYC TLC, 2017</dd></div>
     <div><dt>Tools</dt><dd>Python, pandas, statsmodels, scikit-learn</dd></div>
   </dl>
+
+  <p class="study-standfirst">
+    Estimating what a New York taxi will cost before you get in, knowing only where it
+    starts, where it ends and what time it is. A multiple linear regression model that
+    explains 87% of the variation in fares with a mean error of $2.16.
+  </p>
 
   <div class="study-body">
 
@@ -114,11 +126,6 @@
       mean duration. Rush hour barely moves the estimate.
     </p>
 
-    <figure class="shot">
-      <img src="../../assets/img/automatidata-resultados.jpg" alt="Actual versus predicted fare, and a residual distribution centred on zero" loading="lazy" width="1654" height="588">
-      <figcaption>Left: actual versus predicted fare. Right: residuals cluster around zero (mean 0.02).</figcaption>
-    </figure>
-
     <h2>What I found in the data</h2>
     <p>
       Plotting duration against fare revealed a perfectly horizontal line at $52: many
@@ -161,6 +168,9 @@
 
   </div>
 
+
+  <p class="study-back-row"><a class="study-back" href="../index.html#work">← All projects</a></p>
+
 </main>
 
 <footer class="colophon">
@@ -169,5 +179,6 @@
   <p class="colophon-links"><a href="https://www.linkedin.com/in/rodolfo-gaspary">LinkedIn</a> · <a href="https://github.com/RodolfoGaspary">GitHub</a></p>
 </footer>
 
+<script src="../../assets/js/motion.js?v=20261021"></script>
 </body>
 </html>

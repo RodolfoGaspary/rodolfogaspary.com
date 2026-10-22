@@ -44,15 +44,21 @@
 
 <main class="study">
 
-  <a class="study-back" href="../index.html#trabajo">Volver al índice</a>
+  <header class="study-head">
+    <h1>Modelo de tarifas de taxi</h1>
+    <div class="study-head-side">
+      <p class="study-lede">Regresión lineal múltiple que estima la tarifa de un taxi de Nueva York antes del viaje. R² de 0.87 en prueba y un error medio de $2.16.</p>
+      <p class="study-actions">
+        <a class="button" href="../descargas/automatidata/automatidata-notebook.html">Ver el notebook</a>
+        <a class="button button--quiet" href="https://github.com/RodolfoGaspary/NYC-Taxi-Fare-Regression">Repositorio en GitHub</a>
+      </p>
+    </div>
+  </header>
 
-  <h1>Modelo de tarifas de taxi</h1>
-
-  <p class="study-standfirst">
-    Estimar cuánto costará un taxi en Nueva York antes de subir, sabiendo solo de dónde
-    sale, a dónde va y a qué hora. Un modelo de regresión lineal múltiple que explica el
-    87&nbsp;% de la variación de la tarifa con un error medio de $2.16.
-  </p>
+  <figure class="study-lead study-lead--chart">
+    <img src="../assets/img/automatidata-resultados.jpg" alt="Tarifa real contra predicha, y distribución de los residuos centrada en cero" loading="lazy" width="1654" height="588">
+    <figcaption>Izquierda: tarifa real contra predicha. Derecha: los residuos se concentran alrededor de cero (media 0.02).</figcaption>
+  </figure>
 
   <dl class="study-facts">
     <div><dt>Rol</dt><dd>Análisis y modelado, trabajo individual</dd></div>
@@ -60,6 +66,12 @@
     <div><dt>Datos</dt><dd>22,699 viajes · NYC TLC, 2017</dd></div>
     <div><dt>Herramientas</dt><dd>Python, pandas, statsmodels, scikit-learn</dd></div>
   </dl>
+
+  <p class="study-standfirst">
+    Estimar cuánto costará un taxi en Nueva York antes de subir, sabiendo solo de dónde
+    sale, a dónde va y a qué hora. Un modelo de regresión lineal múltiple que explica el
+    87&nbsp;% de la variación de la tarifa con un error medio de $2.16.
+  </p>
 
   <div class="study-body">
 
@@ -114,11 +126,6 @@
       $3.40 de la duración promedio. La hora punta apenas mueve la estimación.
     </p>
 
-    <figure class="shot">
-      <img src="../assets/img/automatidata-resultados.jpg" alt="Tarifa real contra predicha, y distribución de los residuos centrada en cero" loading="lazy" width="1654" height="588">
-      <figcaption>Izquierda: tarifa real contra predicha. Derecha: los residuos se concentran alrededor de cero (media 0.02).</figcaption>
-    </figure>
-
     <h2>Lo que encontré en los datos</h2>
     <p>
       Al graficar duración contra tarifa apareció una línea horizontal perfecta en $52:
@@ -162,6 +169,9 @@
 
   </div>
 
+
+  <p class="study-back-row"><a class="study-back" href="../index.html#trabajo">← Todos los proyectos</a></p>
+
 </main>
 
 <footer class="colophon">
@@ -170,5 +180,6 @@
   <p class="colophon-links"><a href="https://www.linkedin.com/in/rodolfo-gaspary">LinkedIn</a> · <a href="https://github.com/RodolfoGaspary">GitHub</a></p>
 </footer>
 
+<script src="../assets/js/motion.js?v=20261021"></script>
 </body>
 </html>
