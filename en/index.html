@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/proyectos.css?v=20261020">
+<link rel="stylesheet" href="../assets/css/proyectos.css?v=20261021">
 </head>
 <body>
 
@@ -48,24 +48,35 @@
 
 <main>
 
-  <section class="opening">
-    <p class="opening-role">Data and BI Analyst · Industrial and Systems Engineer</p>
-    <h1>From the data model to the dashboard people actually use.</h1>
-    <p class="opening-note">
-      Four years in analytics and data quality. I model relational databases, write advanced
-      SQL, build ETL pipelines and carry the result through to dashboards management actually
-      reads. Currently coordinating data quality for BBVA at NTT DATA.
-    </p>
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Dashboards people use.</h1>
+    <div class="hero-side">
+      <p class="hero-lede">
+        Data and BI analyst with four years' experience. I model the database, write the SQL
+        and ship the dashboard. Currently coordinating data quality for BBVA at NTT DATA.
+      </p>
+      <p class="hero-actions">
+        <a class="button" href="../en/contact.html">Get in touch</a>
+        <a class="button button--quiet" href="../Resume_Rodolfo_Gaspary_Data_Analyst_EN.pdf">Download résumé</a>
+      </p>
+    </div>
+  </section>
 
-    <ul class="stack-strip" aria-label="Core technologies">
-      <li>SQL</li><li>MySQL</li><li>SQL Server</li><li>BigQuery</li><li>Python</li>
-      <li>Power BI</li><li>Tableau</li><li>Looker Studio</li><li>Power Query</li>
-      <li>ETL</li><li>ER modelling</li><li>Stored procedures</li>
-      <li>Query tuning</li><li>Data governance</li><li>Data QA</li>
-      <li>Advanced Excel</li><li>Git</li>
-    </ul>
+  <figure class="evidence">
+    <a href="projects/nba-naive-bayes.html">
+      <div class="evidence-plate">
+        <img src="../assets/img/nba-resultados-en.jpg" width="1460" height="600"
+             alt="Confusion matrix and metrics of the NBA career longevity classifier against the baseline">
+      </div>
+      <figcaption>
+        <span><strong>NBA career longevity.</strong> Naive Bayes · precision 0.838 against a 0.621 baseline</span>
+        <span class="evidence-cta">Read the case →</span>
+      </figcaption>
+    </a>
+  </figure>
 
-    <dl class="vitals">
+  <div class="vitals">
+    <dl>
       <div>
         <dt>Looking for</dt>
         <dd>Data, analytics and BI roles</dd>
@@ -83,16 +94,16 @@
         <dd>Native Spanish · English C2 (EF SET)</dd>
       </div>
     </dl>
-  </section>
+  </div>
 
   <section id="work" class="work-index" aria-labelledby="work-title">
     <div class="section-head">
       <h2 id="work-title">Selected work</h2>
       <div class="filters" role="group" aria-label="Filter by project type">
         <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="data" aria-pressed="false">Data</button>
         <button type="button" class="filter" data-filter="webapp" aria-pressed="false">Web apps</button>
         <button type="button" class="filter" data-filter="android" aria-pressed="false">Android</button>
-        <button type="button" class="filter" data-filter="data" aria-pressed="false">Data</button>
         <button type="button" class="filter" data-filter="desktop" aria-pressed="false">Desktop</button>
         <button type="button" class="filter" data-filter="site" aria-pressed="false">Websites</button>
       </div>
@@ -101,449 +112,227 @@
     <p class="result-count" role="status" aria-live="polite"></p>
 
     <ol class="works">
-      <li class="work work--lead" data-category="data">
-        <a class="work-link" href="projects/gestkor.html">
-          <div class="work-head">
-            <p class="work-kind">Data · Consulting</p>
-            <h3 class="work-name">GESTKOR database</h3>
-          </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Simplified entity-relationship schema">
-                  <g fill="none" stroke="currentColor" stroke-width="1.5">
-                    <rect x="18"  y="24"  width="86" height="46" rx="3"/>
-                    <rect x="18"  y="118" width="86" height="46" rx="3"/>
-                    <rect x="126" y="70"  width="86" height="58" rx="3"/>
-                    <rect x="234" y="24"  width="68" height="46" rx="3"/>
-                    <rect x="234" y="118" width="68" height="46" rx="3"/>
-                    <path d="M104 47 H126 V88"/>
-                    <path d="M104 141 H126 V112"/>
-                    <path d="M212 92 H234 V70"/>
-                    <path d="M212 108 H234 V141"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.5">
-                    <rect x="26" y="34" width="52" height="3" rx="1.5"/>
-                    <rect x="26" y="43" width="38" height="3" rx="1.5"/>
-                    <rect x="26" y="128" width="52" height="3" rx="1.5"/>
-                    <rect x="26" y="137" width="34" height="3" rx="1.5"/>
-                    <rect x="136" y="82" width="60" height="3" rx="1.5"/>
-                    <rect x="136" y="91" width="44" height="3" rx="1.5"/>
-                    <rect x="136" y="100" width="52" height="3" rx="1.5"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              A full redesign of the corporate database behind a retail maintenance management
-              system, from data flow diagrams through to production deployment.
-            </p>
-            <ul class="stack">
-              <li>Entity-relationship model</li>
-              <li>Normalisation</li>
-              <li>Stored procedures</li>
-              <li>Query tuning</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
-        </a>
-      </li>
-
       <li class="work" data-category="data">
         <a class="work-link" href="projects/automatidata.html">
-          <div class="work-head">
-            <p class="work-kind">Data · Predictive model</p>
-            <h3 class="work-name">Taxi fare model</h3>
+          <div class="plate plate--chart">
+            <img src="../assets/img/automatidata-dispersion.jpg" alt="Scatter of fare against mean trip duration" loading="lazy" width="830" height="600">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Actual versus predicted fare, with points aligned to the diagonal">
-                  <g fill="none" stroke="currentColor" stroke-width="1.5">
-                    <path d="M30 14 V182 H306"/>
-                  </g>
-                  <path d="M30 182 L302 18" fill="none" stroke="#8A6A1F" stroke-width="1.5" stroke-dasharray="4 4"/>
-                  <g fill="currentColor" opacity="0.55">
-                    <circle cx="122" cy="117" r="3"/>
-                    <circle cx="59" cy="151" r="3"/>
-                    <circle cx="175" cy="97" r="3"/>
-                    <circle cx="168" cy="96" r="3"/>
-                    <circle cx="50" cy="174" r="3"/>
-                    <circle cx="64" cy="160" r="3"/>
-                    <circle cx="147" cy="109" r="3"/>
-                    <circle cx="97" cy="147" r="3"/>
-                    <circle cx="198" cy="67" r="3"/>
-                    <circle cx="140" cy="120" r="3"/>
-                    <circle cx="285" cy="23" r="3"/>
-                    <circle cx="113" cy="125" r="3"/>
-                    <circle cx="77" cy="146" r="3"/>
-                    <circle cx="245" cy="46" r="3"/>
-                    <circle cx="86" cy="162" r="3"/>
-                    <circle cx="134" cy="127" r="3"/>
-                    <circle cx="178" cy="89" r="3"/>
-                    <circle cx="92" cy="143" r="3"/>
-                    <circle cx="211" cy="82" r="3"/>
-                    <circle cx="187" cy="83" r="3"/>
-                    <circle cx="154" cy="113" r="3"/>
-                    <circle cx="216" cy="51" r="3"/>
-                    <circle cx="102" cy="151" r="3"/>
-                    <circle cx="260" cy="50" r="3"/>
-                    <circle cx="223" cy="73" r="3"/>
-                    <circle cx="70" cy="126" r="3"/>
-                    <circle cx="146" cy="112" r="3"/>
-                    <circle cx="163" cy="108" r="3"/>
-                    <circle cx="51" cy="177" r="3"/>
-                    <circle cx="184" cy="106" r="3"/>
-                    <circle cx="260" cy="50" r="3"/>
-                    <circle cx="190" cy="69" r="3"/>
-                    <circle cx="186" cy="109" r="3"/>
-                    <circle cx="277" cy="27" r="3"/>
-                    <circle cx="160" cy="106" r="3"/>
-                    <circle cx="216" cy="73" r="3"/>
-                    <circle cx="203" cy="56" r="3"/>
-                    <circle cx="112" cy="133" r="3"/>
-                    <circle cx="137" cy="118" r="3"/>
-                    <circle cx="156" cy="108" r="3"/>
-                    <circle cx="83" cy="147" r="3"/>
-                    <circle cx="233" cy="57" r="3"/>
-                    <circle cx="73" cy="156" r="3"/>
-                    <circle cx="259" cy="33" r="3"/>
-                    <circle cx="61" cy="177" r="3"/>
-                    <circle cx="262" cy="38" r="3"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Multiple linear regression that estimates a New York taxi fare before the
-              trip. Test R² of 0.87 and a mean error of $2.16.
-            </p>
-            <ul class="stack">
-              <li>Python</li>
-              <li>pandas</li>
-              <li>statsmodels</li>
-              <li>OLS regression</li>
-            </ul>
-            <span class="work-cta">See how it's built</span>
-          </div>
+          <h3 class="work-name">Taxi fare model</h3>
+          <p class="work-line">
+            Multiple linear regression that estimates a New York taxi fare before the
+            trip. Test R² of 0.87 and a mean error of $2.16.
+          </p>
+          <p class="work-tags">Predictive model · Python, pandas, statsmodels, OLS regression</p>
         </a>
       </li>
 
       <li class="work" data-category="data">
         <a class="work-link" href="projects/nba-naive-bayes.html">
-          <div class="work-head">
-            <p class="work-kind">Data · Classification</p>
-            <h3 class="work-name">NBA career longevity</h3>
+          <div class="plate plate--chart plate--chart-right">
+            <img src="../assets/img/nba-resultados-en.jpg" alt="Accuracy, precision, recall and F1 of the classifier against the baseline" loading="lazy" width="1460" height="600">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Confusion matrix: 105 true negatives, 22 false positives, 94 false negatives and 114 true positives">
-                  <g fill="currentColor">
-                    <rect x="70" y="16" width="86" height="80" opacity="0.55"/>
-                    <rect x="164" y="16" width="86" height="80" opacity="0.12"/>
-                    <rect x="70" y="104" width="86" height="80" opacity="0.45"/>
-                    <rect x="164" y="104" width="86" height="80" opacity="0.62"/>
-                  </g>
-                  <rect x="70" y="104" width="86" height="80" fill="none" stroke="#8A6A1F" stroke-width="2.5"/>
-                  <g font-family="inherit" font-size="22" font-weight="600" text-anchor="middle">
-                    <text x="113" y="63" fill="#fff">105</text>
-                    <text x="207" y="63" fill="currentColor">22</text>
-                    <text x="113" y="151" fill="#fff">94</text>
-                    <text x="207" y="151" fill="#fff">114</text>
-                  </g>
-                </svg>
-              </div>
-            </div>
+          <h3 class="work-name">NBA career longevity</h3>
+          <p class="work-line">
+            Naive Bayes classifier that predicts whether an NBA rookie will still be in the league
+            five years later. Right 84% of the time it predicts a long career.
+          </p>
+          <p class="work-tags">Classification · Python, scikit-learn, Naive Bayes</p>
+        </a>
+      </li>
+
+      <li class="work" data-category="data">
+        <a class="work-link" href="projects/gestkor.html">
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Simplified entity-relationship schema">
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="18"  y="24"  width="86" height="46" rx="3"/>
+                <rect x="18"  y="118" width="86" height="46" rx="3"/>
+                <rect x="126" y="70"  width="86" height="58" rx="3"/>
+                <rect x="234" y="24"  width="68" height="46" rx="3"/>
+                <rect x="234" y="118" width="68" height="46" rx="3"/>
+                <path d="M104 47 H126 V88"/>
+                <path d="M104 141 H126 V112"/>
+                <path d="M212 92 H234 V70"/>
+                <path d="M212 108 H234 V141"/>
+              </g>
+              <g fill="currentColor" opacity="0.5">
+                <rect x="26" y="34" width="52" height="3" rx="1.5"/>
+                <rect x="26" y="43" width="38" height="3" rx="1.5"/>
+                <rect x="26" y="128" width="52" height="3" rx="1.5"/>
+                <rect x="26" y="137" width="34" height="3" rx="1.5"/>
+                <rect x="136" y="82" width="60" height="3" rx="1.5"/>
+                <rect x="136" y="91" width="44" height="3" rx="1.5"/>
+                <rect x="136" y="100" width="52" height="3" rx="1.5"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Naive Bayes classifier that predicts whether an NBA rookie will still be in the league
-              five years later. Right 84% of the time it predicts a long career.
-            </p>
-            <ul class="stack">
-              <li>Python</li>
-              <li>scikit-learn</li>
-              <li>Naive Bayes</li>
-              <li>Confusion matrix</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">GESTKOR database</h3>
+          <p class="work-line">
+            A full redesign of the corporate database behind a retail maintenance management
+            system, from data flow diagrams through to production deployment.
+          </p>
+          <p class="work-tags">Consulting · entity-relationship model, normalisation, stored procedures, query tuning</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="projects/gerohub.html">
-          <div class="work-head">
-            <p class="work-kind">Web application · Own product</p>
-            <h3 class="work-name">GeroHub</h3>
+          <div class="plate plate--cover">
+            <img src="../assets/img/gerohub-card.jpg" alt="GeroHub home page" loading="lazy" width="1400" height="875">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--browser">
-              <div class="frame-chrome" aria-hidden="true">
-                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="frame-url">gerohub.com</span>
-              </div>
-              <img class="frame-shot" src="../assets/img/gerohub-card.jpg" alt="GeroHub home page" loading="lazy" width="1400" height="875">
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              An automation suite for small businesses. Its first app pulls six messaging
-              channels into one inbox and uses AI to decide who to answer first.
-            </p>
-            <p class="work-point">
-              Users bring their own AI key and their conversations stay encrypted under their
-              control — a decision that complicates sign-up and removes the objection that
-              kills the sale.
-            </p>
-            <ul class="stack">
-              <li>Cloudflare edge</li>
-              <li>OAuth</li>
-              <li>Multi-provider AI</li>
-              <li>Messaging integrations</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">GeroHub</h3>
+          <p class="work-line">
+            An automation suite for small businesses. Its first app pulls six messaging
+            channels into one inbox and uses AI to decide who to answer first.
+          </p>
+          <p class="work-point">
+            Users bring their own AI key and their conversations stay encrypted under their
+            control — a decision that complicates sign-up and removes the objection that
+            kills the sale.
+          </p>
+          <p class="work-tags">Own product · Cloudflare edge, OAuth, multi-provider AI, messaging integrations</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="projects/ishikawa-creator.html">
-          <div class="work-head">
-            <p class="work-kind">Web application · Quality tool</p>
-            <h3 class="work-name">Ishikawa Creator</h3>
+          <div class="plate plate--cover">
+            <img src="../assets/img/ishikawa-card.jpg" alt="Ishikawa Creator: diagram with the six categories Man, Machine, Environment, Material, Method and Measure" loading="lazy" width="1400" height="664">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--browser">
-              <img class="frame-shot" src="../assets/img/ishikawa-card.jpg" alt="Ishikawa Creator: diagram with the six categories Man, Machine, Environment, Material, Method and Measure" loading="lazy" width="1400" height="664">
-            </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              A cause-and-effect diagram without drawing one. The same information in a
-              nested structure you fill in minutes and save as JSON.
-            </p>
-            <ul class="stack">
-              <li>Single-file HTML</li>
-              <li>JavaScript</li>
-              <li>JSON import/export</li>
-              <li>GitHub Pages</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">Ishikawa Creator</h3>
+          <p class="work-line">
+            A cause-and-effect diagram without drawing one. The same information in a
+            nested structure you fill in minutes and save as JSON.
+          </p>
+          <p class="work-tags">Quality tool · single-file HTML, JavaScript, JSON, GitHub Pages</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="projects/mallas-trujillo.html">
-          <div class="work-head">
-            <p class="work-kind">Web application · Client work</p>
-            <h3 class="work-name">Mallas Trujillo</h3>
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Quote document">
+              <g stroke="currentColor" stroke-width="1.5" fill="none">
+                <rect x="70" y="16" width="180" height="168" rx="4"/>
+                <path d="M70 54 H250"/>
+                <path d="M86 88 H234 M86 112 H234 M86 136 H196"/>
+              </g>
+              <g fill="currentColor" opacity="0.45">
+                <rect x="86" y="30" width="74" height="5" rx="2.5"/>
+                <rect x="86" y="41" width="48" height="4" rx="2"/>
+                <rect x="86" y="76" width="60" height="4" rx="2"/>
+                <rect x="200" y="76" width="34" height="4" rx="2"/>
+                <rect x="86" y="100" width="72" height="4" rx="2"/>
+                <rect x="200" y="100" width="34" height="4" rx="2"/>
+                <rect x="86" y="124" width="54" height="4" rx="2"/>
+                <rect x="200" y="124" width="34" height="4" rx="2"/>
+              </g>
+              <g fill="currentColor">
+                <rect x="176" y="154" width="58" height="6" rx="3"/>
+                <rect x="176" y="166" width="58" height="6" rx="3"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Quote document">
-                  <g stroke="currentColor" stroke-width="1.5" fill="none">
-                    <rect x="70" y="16" width="180" height="168" rx="4"/>
-                    <path d="M70 54 H250"/>
-                    <path d="M86 88 H234 M86 112 H234 M86 136 H196"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.45">
-                    <rect x="86" y="30" width="74" height="5" rx="2.5"/>
-                    <rect x="86" y="41" width="48" height="4" rx="2"/>
-                    <rect x="86" y="76" width="60" height="4" rx="2"/>
-                    <rect x="200" y="76" width="34" height="4" rx="2"/>
-                    <rect x="86" y="100" width="72" height="4" rx="2"/>
-                    <rect x="200" y="100" width="34" height="4" rx="2"/>
-                    <rect x="86" y="124" width="54" height="4" rx="2"/>
-                    <rect x="200" y="124" width="34" height="4" rx="2"/>
-                  </g>
-                  <g fill="currentColor">
-                    <rect x="176" y="154" width="58" height="6" rx="3"/>
-                    <rect x="176" y="166" width="58" height="6" rx="3"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              A quoting system for a safety-netting company. Prices and discount tiers are edited inside the app, not in the code.
-            </p>
-            <ul class="stack">
-              <li>PHP</li>
-              <li>MySQL</li>
-              <li>PDO</li>
-              <li>Bootstrap</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">Mallas Trujillo</h3>
+          <p class="work-line">
+            A quoting system for a safety-netting company. Prices and discount tiers are edited inside the app, not in the code.
+          </p>
+          <p class="work-tags">Client work · PHP, MySQL, PDO, Bootstrap</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="projects/mi-malla.html">
-          <div class="work-head">
-            <p class="work-kind">Web application · Client work</p>
-            <h3 class="work-name">Mi Malla</h3>
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Client search and areas to install">
+              <g stroke="currentColor" stroke-width="1.5" fill="none">
+                <rect x="40" y="18" width="240" height="26" rx="13"/>
+                <circle cx="58" cy="31" r="5"/>
+                <path d="M62 35 l4 4"/>
+                <rect x="40" y="58" width="240" height="40" rx="4"/>
+                <rect x="40" y="110" width="114" height="72" rx="4"/>
+                <rect x="166" y="110" width="114" height="72" rx="4"/>
+              </g>
+              <g fill="currentColor" opacity="0.45">
+                <rect x="74" y="29" width="80" height="4" rx="2"/>
+                <rect x="52" y="68" width="90" height="5" rx="2.5"/>
+                <rect x="52" y="80" width="60" height="4" rx="2"/>
+                <rect x="52" y="122" width="56" height="4" rx="2"/>
+                <rect x="178" y="122" width="56" height="4" rx="2"/>
+              </g>
+              <g fill="currentColor">
+                <rect x="52" y="160" width="40" height="10" rx="2"/>
+                <rect x="178" y="160" width="40" height="10" rx="2"/>
+                <rect x="236" y="70" width="32" height="16" rx="2"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Quote form">
-                  <g stroke="currentColor" stroke-width="1.5" fill="none">
-                    <rect x="70" y="16" width="180" height="168" rx="4"/>
-                    <path d="M70 54 H250"/>
-                    <path d="M86 88 H234 M86 112 H234 M86 136 H196"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.45">
-                    <rect x="86" y="30" width="74" height="5" rx="2.5"/>
-                    <rect x="86" y="41" width="48" height="4" rx="2"/>
-                    <rect x="86" y="76" width="60" height="4" rx="2"/>
-                    <rect x="200" y="76" width="34" height="4" rx="2"/>
-                    <rect x="86" y="100" width="72" height="4" rx="2"/>
-                    <rect x="200" y="100" width="34" height="4" rx="2"/>
-                    <rect x="86" y="124" width="54" height="4" rx="2"/>
-                    <rect x="200" y="124" width="34" height="4" rx="2"/>
-                  </g>
-                  <g fill="currentColor">
-                    <rect x="176" y="154" width="58" height="6" rx="3"/>
-                    <rect x="176" y="166" width="58" height="6" rx="3"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              A quoting tool with a reusable client record: find the client, load their details, then capture the areas to be installed.
-            </p>
-            <ul class="stack">
-              <li>PHP</li>
-              <li>MySQL</li>
-              <li>PDO</li>
-              <li>jQuery</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">Mi Malla</h3>
+          <p class="work-line">
+            A quoting tool with a reusable client record: find the client, load their details, then capture the areas to be installed.
+          </p>
+          <p class="work-tags">Client work · PHP, MySQL, PDO, jQuery</p>
         </a>
       </li>
 
       <li class="work" data-category="android">
         <a class="work-link" href="projects/plenty-tap.html">
-          <div class="work-head">
-            <p class="work-kind">Android · Wear OS</p>
-            <h3 class="work-name">Plenty Tap</h3>
+          <div class="plate plate--phone">
+            <video muted loop playsinline preload="none" data-inview-play poster="../assets/img/plenty-tap-demo.jpg" width="540" height="1170" aria-label="Plenty Tap demo: creating a tracker and marking uses">
+              <source src="../assets/video/plenty-tap-demo.mp4" type="video/mp4">
+            </video>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--phone">
-              <div class="frame-body frame-body--icon">
-                <svg class="pt-icon" viewBox="0 0 120 120" role="img" aria-label="Plenty Tap icon">
-                  <circle cx="60" cy="60" r="52" fill="#1F7A4C"/>
-                  <circle cx="42" cy="44" r="8" fill="#FFFFFF"/>
-                  <circle cx="78" cy="44" r="8" fill="#FFFFFF"/>
-                  <circle cx="42" cy="78" r="8" fill="#FFFFFF"/>
-                  <circle cx="78" cy="78" r="8" fill="#FFFFFF" fill-opacity="0.25"/>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Budgets by number of uses rather than by amount spent. Mark a use from the
-              phone or the watch; both stay in sync.
-            </p>
-            <ul class="stack">
-              <li>Kotlin</li>
-              <li>Jetpack Compose</li>
-              <li>Room</li>
-              <li>Wear Data Layer</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">Plenty Tap</h3>
+          <p class="work-line">
+            Budgets by number of uses rather than by amount spent. Mark a use from the
+            phone or the watch; both stay in sync.
+          </p>
+          <p class="work-tags">Android · Wear OS · Kotlin, Jetpack Compose, Room, Wear Data Layer</p>
         </a>
       </li>
 
       <li class="work" data-category="desktop">
         <a class="work-link" href="projects/display-preset.html">
-          <div class="work-head">
-            <p class="work-kind">Desktop · Open source</p>
-            <h3 class="work-name">Display Preset</h3>
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Two monitors with a preset selector">
+              <g stroke="currentColor" stroke-width="1.5" fill="none">
+                <rect x="26" y="34" width="150" height="94" rx="4"/>
+                <path d="M86 128 v14 M66 142 h60"/>
+                <rect x="192" y="58" width="102" height="64" rx="4"/>
+                <path d="M232 122 v10 M216 132 h40"/>
+              </g>
+              <g fill="currentColor" opacity="0.4">
+                <rect x="40" y="48" width="70" height="5" rx="2.5"/>
+                <rect x="40" y="60" width="46" height="5" rx="2.5"/>
+                <rect x="206" y="72" width="46" height="5" rx="2.5"/>
+                <rect x="206" y="84" width="30" height="5" rx="2.5"/>
+              </g>
+              <g fill="currentColor">
+                <circle cx="150" cy="160" r="5"/>
+                <circle cx="170" cy="160" r="5" opacity="0.4"/>
+                <circle cx="190" cy="160" r="5" opacity="0.4"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Two monitors with a preset selector">
-                  <g stroke="currentColor" stroke-width="1.5" fill="none">
-                    <rect x="26" y="34" width="150" height="94" rx="4"/>
-                    <path d="M86 128 v14 M66 142 h60"/>
-                    <rect x="192" y="58" width="102" height="64" rx="4"/>
-                    <path d="M232 122 v10 M216 132 h40"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.4">
-                    <rect x="40" y="48" width="70" height="5" rx="2.5"/>
-                    <rect x="40" y="60" width="46" height="5" rx="2.5"/>
-                    <rect x="206" y="72" width="46" height="5" rx="2.5"/>
-                    <rect x="206" y="84" width="30" height="5" rx="2.5"/>
-                  </g>
-                  <g fill="currentColor">
-                    <circle cx="150" cy="160" r="5"/>
-                    <circle cx="170" cy="160" r="5" opacity="0.4"/>
-                    <circle cx="190" cy="160" r="5" opacity="0.4"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Saves complete monitor configurations — resolution, refresh rate, order and position — and switches between them from the system tray.
-            </p>
-            <ul class="stack">
-              <li>C#</li>
-              <li>.NET</li>
-              <li>Windows</li>
-              <li>MIT licence</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">Display Preset</h3>
+          <p class="work-line">
+            Saves complete monitor configurations — resolution, refresh rate, order and position — and switches between them from the system tray.
+          </p>
+          <p class="work-tags">Desktop · open source · C#, .NET, Windows, MIT licence</p>
         </a>
       </li>
 
       <li class="work" data-category="site">
         <a class="work-link" href="projects/gaspary-digital.html">
-          <div class="work-head">
-            <p class="work-kind">Website</p>
-            <h3 class="work-name">Gaspary Digital</h3>
+          <div class="plate plate--cover">
+            <img src="../assets/img/gaspary-digital-card.jpg" alt="Gaspary Digital home page" loading="lazy" width="1400" height="875">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--browser">
-              <div class="frame-chrome" aria-hidden="true">
-                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="frame-url">gasparydigital.com</span>
-              </div>
-              <img class="frame-shot" src="../assets/img/gaspary-digital-card.jpg" alt="Gaspary Digital home page" loading="lazy" width="1400" height="875">
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              The static site behind my freelance practice, written so that both Google and
-              generative engines can read and cite it.
-            </p>
-            <ul class="stack">
-              <li>HTML and CSS</li>
-              <li>Schema.org</li>
-              <li>Technical SEO</li>
-            </ul>
-            <span class="work-cta">See how it is built</span>
-          </div>
+          <h3 class="work-name">Gaspary Digital</h3>
+          <p class="work-line">
+            The static site behind my freelance practice, written so that both Google and
+            generative engines can read and cite it.
+          </p>
+          <p class="work-tags">Website · HTML and CSS, Schema.org, technical SEO</p>
         </a>
       </li>
     </ol>
@@ -604,7 +393,7 @@
       <div class="cap">
         <h3>Analytics and BI</h3>
         <p>Python, SQL (MySQL, SQL Server, BigQuery), Power BI, Tableau, Looker Studio,
-           Power Query, ETL and exploratory analysis.</p>
+           Power Query, advanced Excel, ETL and exploratory analysis.</p>
       </div>
       <div class="cap">
         <h3>Quality and governance</h3>
@@ -614,7 +403,7 @@
       <div class="cap">
         <h3>Product engineering</h3>
         <p>HTML, CSS and JavaScript without heavy frameworks; Kotlin with Jetpack Compose and
-           Room; edge deployment.</p>
+           Room; Git and edge deployment.</p>
       </div>
     </div>
   </section>
@@ -640,6 +429,7 @@
 </footer>
 
 <script src="../assets/js/projects-en.js?v=20261020"></script>
+<script src="../assets/js/motion.js?v=20261021"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

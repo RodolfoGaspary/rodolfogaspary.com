@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/proyectos.css?v=20261020">
+<link rel="stylesheet" href="assets/css/proyectos.css?v=20261021">
 </head>
 <body>
 
@@ -48,24 +48,35 @@
 
 <main>
 
-  <section class="opening">
-    <p class="opening-role">Analista de Datos y BI · Ingeniero Industrial y de Sistemas</p>
-    <h1>Del modelo de datos al tablero que se usa todos los días.</h1>
-    <p class="opening-note">
-      Cuatro años en analítica y calidad de datos. Modelo bases de datos relacionales,
-      escribo SQL avanzado, construyo procesos ETL y llevo el resultado a tableros que la
-      gerencia realmente lee. Hoy coordino calidad de datos para BBVA desde NTT DATA.
-    </p>
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Datos que la gerencia sí lee.</h1>
+    <div class="hero-side">
+      <p class="hero-lede">
+        Analista de datos y BI con cuatro años de experiencia. Modelo la base, escribo el SQL
+        y entrego el tablero. Hoy coordino calidad de datos para BBVA desde NTT DATA.
+      </p>
+      <p class="hero-actions">
+        <a class="button" href="contacto.html">Escríbeme</a>
+        <a class="button button--quiet" href="CV_Rodolfo_Gaspary_Data_Analyst.pdf">Descargar CV</a>
+      </p>
+    </div>
+  </section>
 
-    <ul class="stack-strip" aria-label="Tecnologías principales">
-      <li>SQL</li><li>MySQL</li><li>SQL Server</li><li>BigQuery</li><li>Python</li>
-      <li>Power BI</li><li>Tableau</li><li>Looker Studio</li><li>Power Query</li>
-      <li>ETL</li><li>Modelado entidad-relación</li><li>Stored procedures</li>
-      <li>Query tuning</li><li>Gobierno de datos</li><li>QA de datos</li>
-      <li>Excel avanzado</li><li>Git</li>
-    </ul>
+  <figure class="evidence">
+    <a href="proyectos/nba-naive-bayes.html">
+      <div class="evidence-plate">
+        <img src="assets/img/nba-resultados-es.jpg" width="1460" height="600"
+             alt="Matriz de confusión y métricas del clasificador de permanencia en la NBA frente a la línea base">
+      </div>
+      <figcaption>
+        <span><strong>Permanencia en la NBA.</strong> Naive Bayes · precisión 0.838 frente a una línea base de 0.621</span>
+        <span class="evidence-cta">Ver el caso →</span>
+      </figcaption>
+    </a>
+  </figure>
 
-    <dl class="vitals">
+  <div class="vitals">
+    <dl>
       <div>
         <dt>Busco</dt>
         <dd>Roles de datos, analytics y BI</dd>
@@ -83,16 +94,16 @@
         <dd>Español nativo · Inglés C2 (EF SET)</dd>
       </div>
     </dl>
-  </section>
+  </div>
 
   <section id="trabajo" class="work-index" aria-labelledby="work-title">
     <div class="section-head">
       <h2 id="work-title">Trabajo seleccionado</h2>
       <div class="filters" role="group" aria-label="Filtrar por tipo de proyecto">
         <button type="button" class="filter is-active" data-filter="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filter" data-filter="datos" aria-pressed="false">Datos</button>
         <button type="button" class="filter" data-filter="webapp" aria-pressed="false">Aplicaciones web</button>
         <button type="button" class="filter" data-filter="android" aria-pressed="false">Android</button>
-        <button type="button" class="filter" data-filter="datos" aria-pressed="false">Datos</button>
         <button type="button" class="filter" data-filter="escritorio" aria-pressed="false">Escritorio</button>
         <button type="button" class="filter" data-filter="sitio" aria-pressed="false">Sitios web</button>
       </div>
@@ -101,449 +112,227 @@
     <p class="result-count" role="status" aria-live="polite"></p>
 
     <ol class="works">
-      <li class="work work--lead" data-category="datos">
-        <a class="work-link" href="proyectos/gestkor.html">
-          <div class="work-head">
-            <p class="work-kind">Datos · Consultoría</p>
-            <h3 class="work-name">Base de datos GESTKOR</h3>
-          </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Esquema entidad-relación simplificado">
-                  <g fill="none" stroke="currentColor" stroke-width="1.5">
-                    <rect x="18"  y="24"  width="86" height="46" rx="3"/>
-                    <rect x="18"  y="118" width="86" height="46" rx="3"/>
-                    <rect x="126" y="70"  width="86" height="58" rx="3"/>
-                    <rect x="234" y="24"  width="68" height="46" rx="3"/>
-                    <rect x="234" y="118" width="68" height="46" rx="3"/>
-                    <path d="M104 47 H126 V88"/>
-                    <path d="M104 141 H126 V112"/>
-                    <path d="M212 92 H234 V70"/>
-                    <path d="M212 108 H234 V141"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.5">
-                    <rect x="26" y="34" width="52" height="3" rx="1.5"/>
-                    <rect x="26" y="43" width="38" height="3" rx="1.5"/>
-                    <rect x="26" y="128" width="52" height="3" rx="1.5"/>
-                    <rect x="26" y="137" width="34" height="3" rx="1.5"/>
-                    <rect x="136" y="82" width="60" height="3" rx="1.5"/>
-                    <rect x="136" y="91" width="44" height="3" rx="1.5"/>
-                    <rect x="136" y="100" width="52" height="3" rx="1.5"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Rediseño completo de la base de datos corporativa de un sistema de gestión de
-              mantenimiento retail, de los diagramas de flujo al despliegue en producción.
-            </p>
-            <ul class="stack">
-              <li>Modelo entidad-relación</li>
-              <li>Normalización</li>
-              <li>Stored procedures</li>
-              <li>Query tuning</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
-        </a>
-      </li>
-
       <li class="work" data-category="datos">
         <a class="work-link" href="proyectos/automatidata.html">
-          <div class="work-head">
-            <p class="work-kind">Datos · Modelo predictivo</p>
-            <h3 class="work-name">Modelo de tarifas de taxi</h3>
+          <div class="plate plate--chart">
+            <img src="assets/img/automatidata-dispersion.jpg" alt="Dispersión de la tarifa contra la duración media del viaje" loading="lazy" width="830" height="600">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Tarifa real contra predicha, con los puntos alineados a la diagonal">
-                  <g fill="none" stroke="currentColor" stroke-width="1.5">
-                    <path d="M30 14 V182 H306"/>
-                  </g>
-                  <path d="M30 182 L302 18" fill="none" stroke="#8A6A1F" stroke-width="1.5" stroke-dasharray="4 4"/>
-                  <g fill="currentColor" opacity="0.55">
-                    <circle cx="122" cy="117" r="3"/>
-                    <circle cx="59" cy="151" r="3"/>
-                    <circle cx="175" cy="97" r="3"/>
-                    <circle cx="168" cy="96" r="3"/>
-                    <circle cx="50" cy="174" r="3"/>
-                    <circle cx="64" cy="160" r="3"/>
-                    <circle cx="147" cy="109" r="3"/>
-                    <circle cx="97" cy="147" r="3"/>
-                    <circle cx="198" cy="67" r="3"/>
-                    <circle cx="140" cy="120" r="3"/>
-                    <circle cx="285" cy="23" r="3"/>
-                    <circle cx="113" cy="125" r="3"/>
-                    <circle cx="77" cy="146" r="3"/>
-                    <circle cx="245" cy="46" r="3"/>
-                    <circle cx="86" cy="162" r="3"/>
-                    <circle cx="134" cy="127" r="3"/>
-                    <circle cx="178" cy="89" r="3"/>
-                    <circle cx="92" cy="143" r="3"/>
-                    <circle cx="211" cy="82" r="3"/>
-                    <circle cx="187" cy="83" r="3"/>
-                    <circle cx="154" cy="113" r="3"/>
-                    <circle cx="216" cy="51" r="3"/>
-                    <circle cx="102" cy="151" r="3"/>
-                    <circle cx="260" cy="50" r="3"/>
-                    <circle cx="223" cy="73" r="3"/>
-                    <circle cx="70" cy="126" r="3"/>
-                    <circle cx="146" cy="112" r="3"/>
-                    <circle cx="163" cy="108" r="3"/>
-                    <circle cx="51" cy="177" r="3"/>
-                    <circle cx="184" cy="106" r="3"/>
-                    <circle cx="260" cy="50" r="3"/>
-                    <circle cx="190" cy="69" r="3"/>
-                    <circle cx="186" cy="109" r="3"/>
-                    <circle cx="277" cy="27" r="3"/>
-                    <circle cx="160" cy="106" r="3"/>
-                    <circle cx="216" cy="73" r="3"/>
-                    <circle cx="203" cy="56" r="3"/>
-                    <circle cx="112" cy="133" r="3"/>
-                    <circle cx="137" cy="118" r="3"/>
-                    <circle cx="156" cy="108" r="3"/>
-                    <circle cx="83" cy="147" r="3"/>
-                    <circle cx="233" cy="57" r="3"/>
-                    <circle cx="73" cy="156" r="3"/>
-                    <circle cx="259" cy="33" r="3"/>
-                    <circle cx="61" cy="177" r="3"/>
-                    <circle cx="262" cy="38" r="3"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Regresión lineal múltiple que estima la tarifa de un taxi de Nueva York antes
-              del viaje. R² de 0.87 en prueba y un error medio de $2.16.
-            </p>
-            <ul class="stack">
-              <li>Python</li>
-              <li>pandas</li>
-              <li>statsmodels</li>
-              <li>Regresión OLS</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Modelo de tarifas de taxi</h3>
+          <p class="work-line">
+            Regresión lineal múltiple que estima la tarifa de un taxi de Nueva York antes
+            del viaje. R² de 0.87 en prueba y un error medio de $2.16.
+          </p>
+          <p class="work-tags">Modelo predictivo · Python, pandas, statsmodels, regresión OLS</p>
         </a>
       </li>
 
       <li class="work" data-category="datos">
         <a class="work-link" href="proyectos/nba-naive-bayes.html">
-          <div class="work-head">
-            <p class="work-kind">Datos · Clasificación</p>
-            <h3 class="work-name">Permanencia en la NBA</h3>
+          <div class="plate plate--chart plate--chart-right">
+            <img src="assets/img/nba-resultados-es.jpg" alt="Exactitud, precisión, sensibilidad y F1 del clasificador frente a la línea base" loading="lazy" width="1460" height="600">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Matriz de confusión: 105 verdaderos negativos, 22 falsos positivos, 94 falsos negativos y 114 verdaderos positivos">
-                  <g fill="currentColor">
-                    <rect x="70" y="16" width="86" height="80" opacity="0.55"/>
-                    <rect x="164" y="16" width="86" height="80" opacity="0.12"/>
-                    <rect x="70" y="104" width="86" height="80" opacity="0.45"/>
-                    <rect x="164" y="104" width="86" height="80" opacity="0.62"/>
-                  </g>
-                  <rect x="70" y="104" width="86" height="80" fill="none" stroke="#8A6A1F" stroke-width="2.5"/>
-                  <g font-family="inherit" font-size="22" font-weight="600" text-anchor="middle">
-                    <text x="113" y="63" fill="#fff">105</text>
-                    <text x="207" y="63" fill="currentColor">22</text>
-                    <text x="113" y="151" fill="#fff">94</text>
-                    <text x="207" y="151" fill="#fff">114</text>
-                  </g>
-                </svg>
-              </div>
-            </div>
+          <h3 class="work-name">Permanencia en la NBA</h3>
+          <p class="work-line">
+            Clasificador Naive Bayes que predice si un novato de la NBA seguirá en la liga cinco
+            años después. Acierta el 84&nbsp;% de sus predicciones positivas.
+          </p>
+          <p class="work-tags">Clasificación · Python, scikit-learn, Naive Bayes</p>
+        </a>
+      </li>
+
+      <li class="work" data-category="datos">
+        <a class="work-link" href="proyectos/gestkor.html">
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Esquema entidad-relación simplificado">
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="18"  y="24"  width="86" height="46" rx="3"/>
+                <rect x="18"  y="118" width="86" height="46" rx="3"/>
+                <rect x="126" y="70"  width="86" height="58" rx="3"/>
+                <rect x="234" y="24"  width="68" height="46" rx="3"/>
+                <rect x="234" y="118" width="68" height="46" rx="3"/>
+                <path d="M104 47 H126 V88"/>
+                <path d="M104 141 H126 V112"/>
+                <path d="M212 92 H234 V70"/>
+                <path d="M212 108 H234 V141"/>
+              </g>
+              <g fill="currentColor" opacity="0.5">
+                <rect x="26" y="34" width="52" height="3" rx="1.5"/>
+                <rect x="26" y="43" width="38" height="3" rx="1.5"/>
+                <rect x="26" y="128" width="52" height="3" rx="1.5"/>
+                <rect x="26" y="137" width="34" height="3" rx="1.5"/>
+                <rect x="136" y="82" width="60" height="3" rx="1.5"/>
+                <rect x="136" y="91" width="44" height="3" rx="1.5"/>
+                <rect x="136" y="100" width="52" height="3" rx="1.5"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Clasificador Naive Bayes que predice si un novato de la NBA seguirá en la liga cinco
-              años después. Acierta el 84&nbsp;% de sus predicciones positivas.
-            </p>
-            <ul class="stack">
-              <li>Python</li>
-              <li>scikit-learn</li>
-              <li>Naive Bayes</li>
-              <li>Matriz de confusión</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Base de datos GESTKOR</h3>
+          <p class="work-line">
+            Rediseño completo de la base de datos corporativa de un sistema de gestión de
+            mantenimiento retail, de los diagramas de flujo al despliegue en producción.
+          </p>
+          <p class="work-tags">Consultoría · modelo entidad-relación, normalización, stored procedures, query tuning</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="proyectos/gerohub.html">
-          <div class="work-head">
-            <p class="work-kind">Aplicación web · Producto propio</p>
-            <h3 class="work-name">GeroHub</h3>
+          <div class="plate plate--cover">
+            <img src="assets/img/gerohub-card.jpg" alt="Página principal de GeroHub" loading="lazy" width="1400" height="875">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--browser">
-              <div class="frame-chrome" aria-hidden="true">
-                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="frame-url">gerohub.com</span>
-              </div>
-              <img class="frame-shot" src="assets/img/gerohub-card.jpg" alt="Página principal de GeroHub" loading="lazy" width="1400" height="875">
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Suite de automatización para negocios. Su primera app une seis canales de
-              mensajería en una bandeja y usa IA para decidir a quién responder primero.
-            </p>
-            <p class="work-point">
-              El usuario trae su propia clave de IA y sus conversaciones quedan cifradas
-              bajo su control — una decisión que complica el registro y elimina la
-              objeción que mata la venta.
-            </p>
-            <ul class="stack">
-              <li>Cloudflare edge</li>
-              <li>OAuth</li>
-              <li>Multi-proveedor de IA</li>
-              <li>Integraciones de mensajería</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">GeroHub</h3>
+          <p class="work-line">
+            Suite de automatización para negocios. Su primera app une seis canales de
+            mensajería en una bandeja y usa IA para decidir a quién responder primero.
+          </p>
+          <p class="work-point">
+            El usuario trae su propia clave de IA y sus conversaciones quedan cifradas
+            bajo su control — una decisión que complica el registro y elimina la
+            objeción que mata la venta.
+          </p>
+          <p class="work-tags">Producto propio · Cloudflare edge, OAuth, IA multi-proveedor, integraciones de mensajería</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="proyectos/ishikawa-creator.html">
-          <div class="work-head">
-            <p class="work-kind">Aplicación web · Herramienta de calidad</p>
-            <h3 class="work-name">Ishikawa Creator</h3>
+          <div class="plate plate--cover">
+            <img src="assets/img/ishikawa-card.jpg" alt="Ishikawa Creator: diagrama con las seis categorías Man, Machine, Environment, Material, Method y Measure" loading="lazy" width="1400" height="664">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--browser">
-              <img class="frame-shot" src="assets/img/ishikawa-card.jpg" alt="Ishikawa Creator: diagrama con las seis categorías Man, Machine, Environment, Material, Method y Measure" loading="lazy" width="1400" height="664">
-            </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Un diagrama de causa-efecto sin dibujarlo. La misma información en una
-              estructura anidada que se llena en minutos y se guarda como JSON.
-            </p>
-            <ul class="stack">
-              <li>HTML de un archivo</li>
-              <li>JavaScript</li>
-              <li>Import/export JSON</li>
-              <li>GitHub Pages</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Ishikawa Creator</h3>
+          <p class="work-line">
+            Un diagrama de causa-efecto sin dibujarlo. La misma información en una
+            estructura anidada que se llena en minutos y se guarda como JSON.
+          </p>
+          <p class="work-tags">Herramienta de calidad · HTML de un archivo, JavaScript, JSON, GitHub Pages</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="proyectos/mallas-trujillo.html">
-          <div class="work-head">
-            <p class="work-kind">Aplicación web · Cliente</p>
-            <h3 class="work-name">Mallas Trujillo</h3>
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Documento de proforma">
+              <g stroke="currentColor" stroke-width="1.5" fill="none">
+                <rect x="70" y="16" width="180" height="168" rx="4"/>
+                <path d="M70 54 H250"/>
+                <path d="M86 88 H234 M86 112 H234 M86 136 H196"/>
+              </g>
+              <g fill="currentColor" opacity="0.45">
+                <rect x="86" y="30" width="74" height="5" rx="2.5"/>
+                <rect x="86" y="41" width="48" height="4" rx="2"/>
+                <rect x="86" y="76" width="60" height="4" rx="2"/>
+                <rect x="200" y="76" width="34" height="4" rx="2"/>
+                <rect x="86" y="100" width="72" height="4" rx="2"/>
+                <rect x="200" y="100" width="34" height="4" rx="2"/>
+                <rect x="86" y="124" width="54" height="4" rx="2"/>
+                <rect x="200" y="124" width="34" height="4" rx="2"/>
+              </g>
+              <g fill="currentColor">
+                <rect x="176" y="154" width="58" height="6" rx="3"/>
+                <rect x="176" y="166" width="58" height="6" rx="3"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Documento de proforma">
-                  <g stroke="currentColor" stroke-width="1.5" fill="none">
-                    <rect x="70" y="16" width="180" height="168" rx="4"/>
-                    <path d="M70 54 H250"/>
-                    <path d="M86 88 H234 M86 112 H234 M86 136 H196"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.45">
-                    <rect x="86" y="30" width="74" height="5" rx="2.5"/>
-                    <rect x="86" y="41" width="48" height="4" rx="2"/>
-                    <rect x="86" y="76" width="60" height="4" rx="2"/>
-                    <rect x="200" y="76" width="34" height="4" rx="2"/>
-                    <rect x="86" y="100" width="72" height="4" rx="2"/>
-                    <rect x="200" y="100" width="34" height="4" rx="2"/>
-                    <rect x="86" y="124" width="54" height="4" rx="2"/>
-                    <rect x="200" y="124" width="34" height="4" rx="2"/>
-                  </g>
-                  <g fill="currentColor">
-                    <rect x="176" y="154" width="58" height="6" rx="3"/>
-                    <rect x="176" y="166" width="58" height="6" rx="3"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Sistema de cotización para una empresa de mallas de seguridad. Los precios y los tramos de descuento se editan desde la app, no desde el código.
-            </p>
-            <ul class="stack">
-              <li>PHP</li>
-              <li>MySQL</li>
-              <li>PDO</li>
-              <li>Bootstrap</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Mallas Trujillo</h3>
+          <p class="work-line">
+            Sistema de cotización para una empresa de mallas de seguridad. Los precios y los tramos de descuento se editan desde la app, no desde el código.
+          </p>
+          <p class="work-tags">Cliente · PHP, MySQL, PDO, Bootstrap</p>
         </a>
       </li>
 
       <li class="work" data-category="webapp">
         <a class="work-link" href="proyectos/mi-malla.html">
-          <div class="work-head">
-            <p class="work-kind">Aplicación web · Cliente</p>
-            <h3 class="work-name">Mi Malla</h3>
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Buscador de clientes y áreas a instalar">
+              <g stroke="currentColor" stroke-width="1.5" fill="none">
+                <rect x="40" y="18" width="240" height="26" rx="13"/>
+                <circle cx="58" cy="31" r="5"/>
+                <path d="M62 35 l4 4"/>
+                <rect x="40" y="58" width="240" height="40" rx="4"/>
+                <rect x="40" y="110" width="114" height="72" rx="4"/>
+                <rect x="166" y="110" width="114" height="72" rx="4"/>
+              </g>
+              <g fill="currentColor" opacity="0.45">
+                <rect x="74" y="29" width="80" height="4" rx="2"/>
+                <rect x="52" y="68" width="90" height="5" rx="2.5"/>
+                <rect x="52" y="80" width="60" height="4" rx="2"/>
+                <rect x="52" y="122" width="56" height="4" rx="2"/>
+                <rect x="178" y="122" width="56" height="4" rx="2"/>
+              </g>
+              <g fill="currentColor">
+                <rect x="52" y="160" width="40" height="10" rx="2"/>
+                <rect x="178" y="160" width="40" height="10" rx="2"/>
+                <rect x="236" y="70" width="32" height="16" rx="2"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Formulario de cotización">
-                  <g stroke="currentColor" stroke-width="1.5" fill="none">
-                    <rect x="70" y="16" width="180" height="168" rx="4"/>
-                    <path d="M70 54 H250"/>
-                    <path d="M86 88 H234 M86 112 H234 M86 136 H196"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.45">
-                    <rect x="86" y="30" width="74" height="5" rx="2.5"/>
-                    <rect x="86" y="41" width="48" height="4" rx="2"/>
-                    <rect x="86" y="76" width="60" height="4" rx="2"/>
-                    <rect x="200" y="76" width="34" height="4" rx="2"/>
-                    <rect x="86" y="100" width="72" height="4" rx="2"/>
-                    <rect x="200" y="100" width="34" height="4" rx="2"/>
-                    <rect x="86" y="124" width="54" height="4" rx="2"/>
-                    <rect x="200" y="124" width="34" height="4" rx="2"/>
-                  </g>
-                  <g fill="currentColor">
-                    <rect x="176" y="154" width="58" height="6" rx="3"/>
-                    <rect x="176" y="166" width="58" height="6" rx="3"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Cotizador con ficha de cliente reutilizable: se busca al cliente, se cargan sus datos y se levantan las áreas a instalar.
-            </p>
-            <ul class="stack">
-              <li>PHP</li>
-              <li>MySQL</li>
-              <li>PDO</li>
-              <li>jQuery</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Mi Malla</h3>
+          <p class="work-line">
+            Cotizador con ficha de cliente reutilizable: se busca al cliente, se cargan sus datos y se levantan las áreas a instalar.
+          </p>
+          <p class="work-tags">Cliente · PHP, MySQL, PDO, jQuery</p>
         </a>
       </li>
 
       <li class="work" data-category="android">
         <a class="work-link" href="proyectos/plenty-tap.html">
-          <div class="work-head">
-            <p class="work-kind">Android · Wear OS</p>
-            <h3 class="work-name">Plenty Tap</h3>
+          <div class="plate plate--phone">
+            <video muted loop playsinline preload="none" data-inview-play poster="assets/img/plenty-tap-demo.jpg" width="540" height="1170" aria-label="Demostración de Plenty Tap: crear un contador y marcar usos">
+              <source src="assets/video/plenty-tap-demo.mp4" type="video/mp4">
+            </video>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--phone">
-              <div class="frame-body frame-body--icon">
-                <svg class="pt-icon" viewBox="0 0 120 120" role="img" aria-label="Icono de Plenty Tap">
-                  <circle cx="60" cy="60" r="52" fill="#1F7A4C"/>
-                  <circle cx="42" cy="44" r="8" fill="#FFFFFF"/>
-                  <circle cx="78" cy="44" r="8" fill="#FFFFFF"/>
-                  <circle cx="42" cy="78" r="8" fill="#FFFFFF"/>
-                  <circle cx="78" cy="78" r="8" fill="#FFFFFF" fill-opacity="0.25"/>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Controla gastos por número de usos en vez de por monto. Se marca desde el
-              celular o desde el reloj, y ambos quedan sincronizados.
-            </p>
-            <ul class="stack">
-              <li>Kotlin</li>
-              <li>Jetpack Compose</li>
-              <li>Room</li>
-              <li>Wear Data Layer</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Plenty Tap</h3>
+          <p class="work-line">
+            Controla gastos por número de usos en vez de por monto. Se marca desde el
+            celular o desde el reloj, y ambos quedan sincronizados.
+          </p>
+          <p class="work-tags">Android · Wear OS · Kotlin, Jetpack Compose, Room, Wear Data Layer</p>
         </a>
       </li>
 
       <li class="work" data-category="escritorio">
         <a class="work-link" href="proyectos/display-preset.html">
-          <div class="work-head">
-            <p class="work-kind">Escritorio · Código abierto</p>
-            <h3 class="work-name">Display Preset</h3>
+          <div class="plate plate--drawing">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Dos monitores y selector de presets">
+              <g stroke="currentColor" stroke-width="1.5" fill="none">
+                <rect x="26" y="34" width="150" height="94" rx="4"/>
+                <path d="M86 128 v14 M66 142 h60"/>
+                <rect x="192" y="58" width="102" height="64" rx="4"/>
+                <path d="M232 122 v10 M216 132 h40"/>
+              </g>
+              <g fill="currentColor" opacity="0.4">
+                <rect x="40" y="48" width="70" height="5" rx="2.5"/>
+                <rect x="40" y="60" width="46" height="5" rx="2.5"/>
+                <rect x="206" y="72" width="46" height="5" rx="2.5"/>
+                <rect x="206" y="84" width="30" height="5" rx="2.5"/>
+              </g>
+              <g fill="currentColor">
+                <circle cx="150" cy="160" r="5"/>
+                <circle cx="170" cy="160" r="5" opacity="0.4"/>
+                <circle cx="190" cy="160" r="5" opacity="0.4"/>
+              </g>
+            </svg>
           </div>
-          <div class="work-visual">
-            <div class="frame frame--dashboard">
-              <div class="frame-body frame-body--schema">
-                <svg viewBox="0 0 320 200" role="img" aria-label="Dos monitores y selector de presets">
-                  <g stroke="currentColor" stroke-width="1.5" fill="none">
-                    <rect x="26" y="34" width="150" height="94" rx="4"/>
-                    <path d="M86 128 v14 M66 142 h60"/>
-                    <rect x="192" y="58" width="102" height="64" rx="4"/>
-                    <path d="M232 122 v10 M216 132 h40"/>
-                  </g>
-                  <g fill="currentColor" opacity="0.4">
-                    <rect x="40" y="48" width="70" height="5" rx="2.5"/>
-                    <rect x="40" y="60" width="46" height="5" rx="2.5"/>
-                    <rect x="206" y="72" width="46" height="5" rx="2.5"/>
-                    <rect x="206" y="84" width="30" height="5" rx="2.5"/>
-                  </g>
-                  <g fill="currentColor">
-                    <circle cx="150" cy="160" r="5"/>
-                    <circle cx="170" cy="160" r="5" opacity="0.4"/>
-                    <circle cx="190" cy="160" r="5" opacity="0.4"/>
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Guarda configuraciones de monitor completas — resolución, frecuencia, orden y posición — y cambia entre ellas desde la bandeja del sistema.
-            </p>
-            <ul class="stack">
-              <li>C#</li>
-              <li>.NET</li>
-              <li>Windows</li>
-              <li>Licencia MIT</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Display Preset</h3>
+          <p class="work-line">
+            Guarda configuraciones de monitor completas — resolución, frecuencia, orden y posición — y cambia entre ellas desde la bandeja del sistema.
+          </p>
+          <p class="work-tags">Escritorio · código abierto · C#, .NET, Windows, licencia MIT</p>
         </a>
       </li>
 
       <li class="work" data-category="sitio">
         <a class="work-link" href="proyectos/gaspary-digital.html">
-          <div class="work-head">
-            <p class="work-kind">Sitio web</p>
-            <h3 class="work-name">Gaspary Digital</h3>
+          <div class="plate plate--cover">
+            <img src="assets/img/gaspary-digital-card.jpg" alt="Página principal de Gaspary Digital" loading="lazy" width="1400" height="875">
           </div>
-          <div class="work-visual">
-            <div class="frame frame--browser">
-              <div class="frame-chrome" aria-hidden="true">
-                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="frame-url">gasparydigital.com</span>
-              </div>
-              <img class="frame-shot" src="assets/img/gaspary-digital-card.jpg" alt="Página principal de Gaspary Digital" loading="lazy" width="1400" height="875">
-            </div>
-          </div>
-          <div class="work-meta">
-            <p class="work-line">
-              Sitio estático de mi práctica freelance, escrito para que tanto Google como
-              los motores de IA lo entiendan y lo citen.
-            </p>
-            <ul class="stack">
-              <li>HTML y CSS</li>
-              <li>Schema.org</li>
-              <li>SEO técnico</li>
-            </ul>
-            <span class="work-cta">Ver cómo está construido</span>
-          </div>
+          <h3 class="work-name">Gaspary Digital</h3>
+          <p class="work-line">
+            Sitio estático de mi práctica freelance, escrito para que tanto Google como
+            los motores de IA lo entiendan y lo citen.
+          </p>
+          <p class="work-tags">Sitio web · HTML y CSS, Schema.org, SEO técnico</p>
         </a>
       </li>
     </ol>
@@ -603,7 +392,7 @@
       <div class="cap">
         <h3>Análisis y BI</h3>
         <p>Python, SQL (MySQL, SQL Server, BigQuery), Power BI, Tableau, Looker Studio,
-           Power Query, ETL y análisis exploratorio.</p>
+           Power Query, Excel avanzado, ETL y análisis exploratorio.</p>
       </div>
       <div class="cap">
         <h3>Calidad y gobierno</h3>
@@ -613,7 +402,7 @@
       <div class="cap">
         <h3>Construcción de producto</h3>
         <p>HTML, CSS y JavaScript sin frameworks pesados; Kotlin con Jetpack Compose y Room;
-           despliegue en edge.</p>
+           Git y despliegue en edge.</p>
       </div>
     </div>
   </section>
@@ -639,6 +428,7 @@
 </footer>
 
 <script src="assets/js/proyectos.js?v=20261020"></script>
+<script src="assets/js/motion.js?v=20261021"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
